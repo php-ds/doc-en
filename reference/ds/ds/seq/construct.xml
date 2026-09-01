@@ -11,12 +11,12 @@
   &reftitle.description;
   <constructorsynopsis>
    <modifier>public</modifier> <methodname>Ds\Seq::__construct</methodname>
-   <methodparam choice="opt" rep="repeat"><type>mixed</type><parameter>values</parameter></methodparam>
+   <methodparam choice="opt"><type>mixed</type><parameter>values</parameter><initializer>&null;</initializer></methodparam>
   </constructorsynopsis>
-  <para>
-    Creates a new instance, using either a <classname>traversable</classname>
+  <simpara>
+    Creates a new instance, using either a <classname>Traversable</classname>
     object or an &array; for the initial <parameter>values</parameter>.
-  </para>
+  </simpara>
  </refsect1>
 
  <refsect1 role="parameters">
@@ -31,6 +31,15 @@
     </listitem>
    </varlistentry>
   </variablelist>
+ </refsect1>
+
+ <refsect1 role="errors">
+  &reftitle.errors;
+  <simpara>
+   Throws an <exceptionname>InvalidArgumentException</exceptionname> if
+   <parameter>values</parameter> is neither an array nor a
+   <classname>Traversable</classname> object.
+  </simpara>
  </refsect1>
 
  <refsect1 role="examples">
